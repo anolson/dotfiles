@@ -23,7 +23,7 @@ alias gvt="go test -v ./..."
 
 # Editors
 alias s="subl ."
-alias c="cursor ."
+alias c="code ."
 
 # Airport
 alias airport="/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport"
