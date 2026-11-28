@@ -5,10 +5,12 @@ echo "💎 Bundling..."
 echo ""
 bundle install
 
-echo ""
-echo "📦 Installing packages..."
-echo ""
-yarn install
+if [ -f package.json ]; then
+  echo ""
+  echo "📦 Installing packages..."
+  echo ""
+  if [ -f yarn.lock ]; then yarn install; else npm install; fi
+fi
 
 echo ""
 echo "⚡️ Running Migrations..."
